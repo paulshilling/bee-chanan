@@ -1,195 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gallery - Bee Chanan</title>
-    <style>
-        :root {
-            color-scheme: light;
-            --bg: #FEFAF0;
-            --surface: #ffffff;
-            --surface-soft: #F3F1C4;
-            --text: #403F2B;
-            --text-muted: #5A553D;
-            --accent: #A18A5F;
-            --border: rgba(64, 63, 43, 0.08);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Avenir', 'Segoe UI', sans-serif;
-            line-height: 1.6;
-            color: var(--text);
-            background: var(--bg);
-            max-width: 1180px;
-            margin: 0 auto;
-            padding: 0 20px 40px;
-        }
-
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background: radial-gradient(circle at top left, rgba(243, 241, 196, 0.3), transparent 28%), radial-gradient(circle at bottom right, rgba(217, 217, 204, 0.2), transparent 30%);
-            pointer-events: none;
-            z-index: -1;
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 28px 0 24px;
-            border-bottom: 1px solid rgba(64, 63, 43, 0.12);
-            position: sticky;
-            top: 0;
-            background: var(--bg);
-            z-index: 5;
-        }
-
-        .logo {
-            height: 56px;
-        }
-
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 32px;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--text);
-            font-weight: 600;
-            letter-spacing: 0.02em;
-        }
-
-        nav a:hover {
-            color: var(--accent);
-        }
-
-        .gallery {
-            padding: 60px 0;
-        }
-
-        .gallery-header {
-            max-width: 720px;
-            margin: 0 auto 36px;
-            text-align: center;
-        }
-
-        .gallery h1 {
-            font-size: clamp(2.8rem, 5vw, 3.6rem);
-            font-weight: 500;
-            margin-bottom: 12px;
-            letter-spacing: -0.03em;
-        }
-
-        .gallery-intro {
-            font-size: 1.05rem;
-            color: var(--text-muted);
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 24px;
-        }
-
-        .gallery-item {
-            background: var(--surface);
-            border-radius: 22px;
-            border: 1px solid var(--border);
-            overflow: hidden;
-            box-shadow: 0 8px 32px rgba(64, 63, 43, 0.08);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .gallery-item:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 16px 48px rgba(64, 63, 43, 0.12);
-        }
-
-        .gallery-item img {
-            width: 100%;
-            height: 240px;
-            object-fit: cover;
-            display: block;
-        }
-
-        footer {
-            background: var(--bg);
-            padding: 40px 0 32px;
-            margin-top: 60px;
-            border-top: 1px solid rgba(64, 63, 43, 0.12);
-        }
-
-        .footer-content {
-            max-width: 1180px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        .footer-row {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 18px;
-            font-size: 1rem;
-            color: var(--text-muted);
-        }
-
-        .footer-row a {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .footer-row a:hover {
-            text-decoration: underline;
-        }
-
-        .footer-row img {
-            width: 24px;
-            height: 24px;
-            display: inline-block;
-            vertical-align: middle;
-            filter: saturate(0.7);
-        }
-
-        @media (max-width: 680px) {
-            header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 16px;
-            }
-
-            nav ul {
-                gap: 18px;
-                flex-wrap: wrap;
-            }
-
-            .gallery-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <meta name="description" content="Photos from inside Bee Chanan's hives in Fetcham, Surrey: frames of capped honey, marked queens and the finished jars.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gallery - Bee Chanan">
+    <meta property="og:description" content="A glimpse into the hives behind every jar of Bee Chanan honey.">
+    <meta property="og:url" content="https://www.bee-chanan.com/gallery.html">
+    <meta property="og:image" content="https://www.bee-chanan.com/gallery/4.jpg">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
     <header>
-        <img src="images/logo-transparent.png" alt="Bee Chanan Logo" class="logo">
+        <a href="index.html" class="logo-link" aria-label="Bee Chanan home">
+            <img src="images/logo-transparent.png" alt="Bee Chanan logo" class="logo" width="37" height="50">
+        </a>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#year">The Year</a></li>
                 <li><a href="index.html#about">About</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="gallery.html" aria-current="page">Gallery</a></li>
             </ul>
         </nav>
     </header>
@@ -200,41 +36,86 @@
                 <h1>Gallery</h1>
                 <p class="gallery-intro">A glimpse into the hives, landscapes, and care behind every jar of Bee Chanan honey.</p>
             </div>
-            <div class="gallery-grid" id="gallery-grid">
-                <!-- Images will be loaded here by JavaScript -->
+            <div class="honeycomb">
+                <div class="honeycomb-inner">
+                    <a class="hex" href="gallery/1.jpg" data-caption="Filling a jar straight from the settling tank">
+                        <img src="gallery/thumbs/1.jpg" alt="Filling a jar straight from the settling tank" width="647" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/2.jpg" data-caption="Up close: workers on fresh comb">
+                        <img src="gallery/thumbs/2.jpg" alt="Up close: workers on fresh comb" width="648" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/3.jpg" data-caption="A full frame of capped honey, ready to come off">
+                        <img src="gallery/thumbs/3.jpg" alt="A full frame of capped honey, ready to come off" width="600" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/4.jpg" data-caption="A frame heaving with bees in high summer">
+                        <img src="gallery/thumbs/4.jpg" alt="A frame heaving with bees in high summer" width="600" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/5.jpg" data-caption="Spot the queen: she’s the one with the blue dot">
+                        <img src="gallery/thumbs/5.jpg" alt="Spot the queen: she’s the one with the blue dot" width="800" height="600" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/6.jpg" data-caption="The marked queen making her rounds of the brood frame">
+                        <img src="gallery/thumbs/6.jpg" alt="The marked queen making her rounds of the brood frame" width="800" height="600" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/7.jpg" data-caption="Coming and going at the hive entrance">
+                        <img src="gallery/thumbs/7.jpg" alt="Coming and going at the hive entrance" width="600" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/8.jpg" data-caption="Another heavy frame of capped honey, back from the apiary">
+                        <img src="gallery/thumbs/8.jpg" alt="Another heavy frame of capped honey, back from the apiary" width="600" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/9.jpg" data-caption="Looking down between the frames">
+                        <img src="gallery/thumbs/9.jpg" alt="Looking down between the frames" width="600" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/10.jpg" data-caption="Workers busy around the queen">
+                        <img src="gallery/thumbs/10.jpg" alt="Workers busy around the queen" width="800" height="600" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/11.jpg" data-caption="The blue-marked queen, surrounded by her workers">
+                        <img src="gallery/thumbs/11.jpg" alt="The blue-marked queen, surrounded by her workers" width="800" height="600" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/12.jpg" data-caption="Wax cappings sealing the honey in">
+                        <img src="gallery/thumbs/12.jpg" alt="Wax cappings sealing the honey in" width="600" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/13.jpg" data-caption="The finished jar: School Lane Honey">
+                        <img src="gallery/thumbs/13.jpg" alt="The finished jar: School Lane Honey" width="600" height="800" loading="lazy">
+                    </a>
+                    <a class="hex" href="gallery/14.jpg" data-caption="Comb close up, with nectar glistening in the cells">
+                        <img src="gallery/thumbs/14.jpg" alt="Comb close up, with nectar glistening in the cells" width="800" height="600" loading="lazy">
+                    </a>
+                </div>
             </div>
+            <p class="gallery-hint">Tap a cell to see the full photo.</p>
         </section>
     </main>
 
-    <script>
-        const galleryGrid = document.getElementById('gallery-grid');
-        let imageIndex = 1;
+    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+        <figure>
+            <img src="" alt="">
+            <figcaption>
+                <span data-lightbox-caption></span>
+                <span class="lightbox-count" data-lightbox-count></span>
+            </figcaption>
+        </figure>
+        <button type="button" class="lightbox-btn lightbox-close" aria-label="Close">&times;</button>
+        <button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous photo">&lsaquo;</button>
+        <button type="button" class="lightbox-btn lightbox-next" aria-label="Next photo">&rsaquo;</button>
+    </dialog>
 
-        function loadImage(src) {
-            return new Promise((resolve, reject) => {
-                const img = new Image();
-                img.onload = () => resolve(img);
-                img.onerror = () => reject();
-                img.src = src;
-            });
-        }
+    <footer>
+        <div class="footer-row">
+            <div>
+                <a href="mailto:info@bee-chanan.com">info@bee-chanan.com</a>
+                <br>
+                <span>School Lane, Fetcham, Leatherhead, Surrey, UK</span>
+            </div>
+            <div class="footer-social">
+                <button type="button" class="bee-toggle" data-bee-toggle hidden>Shoo the bees</button>
+                <a href="https://www.instagram.com/beechanan_honey" target="_blank" rel="noopener" aria-label="Bee Chanan on Instagram">
+                    <img src="images/instagram.svg" alt="" width="24" height="24">
+                </a>
+            </div>
+        </div>
+    </footer>
 
-        async function loadGallery() {
-            while (true) {
-                try {
-                    const img = await loadImage(`gallery/${imageIndex}.jpg`);
-                    const div = document.createElement('div');
-                    div.className = 'gallery-item';
-                    div.appendChild(img);
-                    galleryGrid.appendChild(div);
-                    imageIndex++;
-                } catch {
-                    break; // Stop when no more images
-                }
-            }
-        }
-
-        loadGallery();
-    </script>
+    <script src="js/site.js" defer></script>
+    <script src="js/bees.js" defer></script>
 </body>
 </html>
