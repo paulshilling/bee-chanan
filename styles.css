@@ -545,6 +545,8 @@ nav a[aria-current="page"] {
     --f: calc(1.732 * var(--s) + 4 * var(--m) - 1px);
     display: flex;
     justify-content: center;
+    /* The last row of hexagons hangs below the grid (negative bottom margin), so make room for it */
+    padding-bottom: calc(var(--s) * 0.2885 + var(--m));
 }
 
 .honeycomb-inner {
@@ -599,7 +601,7 @@ nav a[aria-current="page"] {
 
 .gallery-hint {
     text-align: center;
-    margin-top: 28px;
+    margin-top: 20px;
     font-size: 0.95rem;
     color: var(--text-muted);
 }
